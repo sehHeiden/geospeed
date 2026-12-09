@@ -275,18 +275,18 @@ Maybe one day I can recommend DuckDB instead.
 
 <!-- BENCHMARK_RESULTS_START -->
 
-**Last updated**: 2026-10-05T18:10:55Z  
+**Last updated**: 2026-12-09T09:07:43Z  
 **Python**: 3.13.7  
 **Dataset**: Test subset (significantly smaller than the full Brandenburg dataset)
 
 | Framework | Status | Duration | Peak RAM | Notes |
 |-----------|--------|----------|----------|-------|
-| GeoPandas | ✅ | 7.3s | 766 MB | Baseline performance |
-| Dask-GeoPandas | ✅ | 5.7s | 853 MB | ~22% faster than GeoPandas |
-| DuckDB | ✅ | 6.8s | 545 MB | Lowest memory usage |
-| GeoPandas (county-wise) | ✅ | 5.8s | 633 MB |  |
-| geofileops | ✅ | 7.7s | 1.2 GB |  |
-| Apache Sedona (PySpark) | ✅ | 34.9s | 2.0 GB |  |
+| GeoPandas | ✅ | 7.1s | 767 MB | Baseline performance |
+| Dask-GeoPandas | ✅ | 5.6s | 910 MB | ~21% faster than GeoPandas |
+| DuckDB | ✅ | 6.8s | 522 MB | Lowest memory usage |
+| GeoPandas (county-wise) | ✅ | 5.8s | 637 MB |  |
+| geofileops | ✅ | 7.4s | 1.4 GB |  |
+| Apache Sedona (PySpark) | ✅ | 35.1s | 1.8 GB |  |
 
 <!-- BENCHMARK_RESULTS_END -->
 
